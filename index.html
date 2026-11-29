@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <meta name="description" content="Tinh Nguyen Duy (Nexus) - Full Stack Developer và IT Helpdesk/Support. Dự án, kỹ năng và thông tin liên hệ.">
+    <meta property="og:title" content="TINHND | IT Helpdesk/Support Portfolio">
+    <meta property="og:description" content="Get to know more about my professional journey">
+    <meta property="og:image" content="https://otisng.github.io/Portforlio/img/avatar.png">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image:width" content="1200">
+    <title>TINHND | IT Helpdesk/Support Portfolio</title>
+    <link rel="icon" href="./img/logo-192.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./tokens.css">
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+
+    <!-- Header / Navigation -->
+    <header class="site-header" id="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="./index.html" aria-label="TINHND - về đầu trang">
+                <img src="./img/logo-192.png" alt="" width="44" height="44">
+                <span class="brand-name">TINHND</span>
+            </a>
+            <nav class="nav-desktop" aria-label="Điều hướng chính">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Mở menu">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
+        </div>
+        <nav class="nav-mobile" id="mobile-menu" aria-label="Điều hướng di động" hidden>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main id="main">
+        <!-- Hero -->
+        <section id="home" class="hero">
+            <div class="wrap hero-grid">
+                <div class="hero-copy">
+                    <p class="hero-greeting" data-bind="greeting">Hello, World</p>
+                    <h1 class="hero-title">
+                        <span data-bind="name">Tinh Nguyen Duy</span>
+                        <span class="hero-nick">còn gọi là <span data-bind="nickname">Nexus</span></span>
+                    </h1>
+                    <p class="hero-role" data-bind="role">Full Stack Developer &amp; IT Helpdesk/Support</p>
+                    <p class="hero-intro" data-bind="intro"></p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary">Hire Me</a>
+                        <a href="#projects" class="btn btn-ghost">Projects</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="portrait">
+                        <img id="hero-avatar" src="./img/avatar.webp" alt="Chân dung Tinh Nguyen Duy" width="360" height="450" fetchpriority="high">
+                    </div>
+                    <div class="terminal" role="img" aria-label="Cửa sổ terminal giới thiệu bản thân">
+                        <div class="terminal-bar">
+                            <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+                            <span class="terminal-title">terminal</span>
+                        </div>
+                        <div class="terminal-body" id="terminal-body" aria-hidden="true"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section">
+            <div class="wrap">
+                <header class="section-head">
+                    <h2>About</h2>
+                    <p>Get to know more about my professional journey</p>
+                </header>
+
+                <div class="about-grid">
+                    <div class="about-photo">
+                        <img id="about-avatar" src="./img/avatar.webp" alt="Tinh Nguyen Duy khi làm việc" loading="lazy" width="320" height="400">
+                    </div>
+                    <div class="about-body">
+                        <div class="lang-tabs" role="tablist" aria-label="Ngôn ngữ giới thiệu">
+                            <button type="button" role="tab" id="tab-vi" aria-selected="true" aria-controls="about-text" data-lang="vi">Tiếng Việt</button>
+                            <button type="button" role="tab" id="tab-en" aria-selected="false" aria-controls="about-text" data-lang="en" tabindex="-1">English</button>
+                        </div>
+                        <div id="about-text" class="prose" role="tabpanel" aria-labelledby="tab-vi"></div>
+
+                        <div class="edu">
+                            <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+                            <div>
+                                <h3>Education</h3>
+                                <p data-bind="education_title">Computer Science Teacher Education</p>
+                                <p class="muted" data-bind="education_school">HCMC University of Education, 2014</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section section-alt">
+            <div class="wrap">
+                <header class="section-head">
+                    <h2>Skills</h2>
+                    <p>Technologies I've worked with</p>
+                </header>
+                <div class="skill-grid" id="skills-list"></div>
+
+                <h3 class="subhead">My Tech Stack</h3>
+                <ul class="stack-list" id="stack-list"></ul>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section">
+            <div class="wrap">
+                <header class="section-head">
+                    <h2>Projects</h2>
+                    <p>Some of my recent work</p>
+                </header>
+                <div class="project-grid" id="projects-list"></div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section contact">
+            <div class="wrap">
+                <header class="section-head">
+                    <h2>Contact</h2>
+                    <p>Let's build something amazing together</p>
+                </header>
+
+                <div class="contact-grid">
+                    <div>
+                        <form id="contact-form" class="form">
+                            <div class="field">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="from_name" autocomplete="name" required>
+                            </div>
+                            <div class="field">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="from_email" autocomplete="email" required>
+                            </div>
+                            <div class="field">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject" required>
+                            </div>
+                            <div class="field">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" id="submit-btn" class="btn btn-primary btn-block">
+                                <span id="btn-text">Send Message</span>
+                                <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                            </button>
+                        </form>
+                        <div id="success-message" class="notice notice-ok" role="status" hidden>
+                            <i class="fas fa-check-circle" aria-hidden="true"></i>
+                            Cảm ơn bạn! Tin nhắn đã được gửi thành công.
+                        </div>
+                        <div id="error-message" class="notice notice-err" role="alert" hidden>
+                            <i class="fas fa-exclamation-circle" aria-hidden="true"></i>
+                            <span id="error-text">Có lỗi xảy ra khi gửi tin nhắn. Vui lòng thử lại sau.</span>
+                        </div>
+                    </div>
+
+                    <aside class="contact-card">
+                        <h3>Get in Touch</h3>
+                        <ul class="contact-list">
+                            <li>
+                                <span class="ico"><i class="fas fa-envelope" aria-hidden="true"></i></span>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p><span data-bind="email">tinhnd.gigamall@gmail.com</span>
+                                        <button type="button" class="copy-btn" data-copy="email" title="Copy email" aria-label="Copy email"><i class="fas fa-copy" aria-hidden="true"></i></button></p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="ico"><i class="fas fa-phone-alt" aria-hidden="true"></i></span>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <p><span data-bind="phone_display">+84 97-690-5xxx</span>
+                                        <button type="button" class="copy-btn" data-copy="phone" title="Copy phone" aria-label="Copy phone"><i class="fas fa-copy" aria-hidden="true"></i></button></p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="ico"><i class="fas fa-map-marker-alt" aria-hidden="true"></i></span>
+                                <div>
+                                    <h4>Location</h4>
+                                    <p><span data-bind="location">Truong Thanh, HCMC</span>
+                                        <button type="button" class="copy-btn" data-copy="location" title="Copy location" aria-label="Copy location"><i class="fas fa-copy" aria-hidden="true"></i></button></p>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <h4 class="social-title">Connect with me</h4>
+                        <div class="social" data-social></div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="./index.html" aria-label="TINHND - về đầu trang">
+                <img src="./img/logo-192.png" alt="" width="40" height="40">
+                <span class="brand-name">TINHND</span>
+            </a>
+            <p class="muted">© 2025 TINHND. All rights reserved.</p>
+            <div class="social social-sm" data-social></div>
+            <a class="admin-link" href="/admin" rel="nofollow" title="Quản trị"><i class="fas fa-lock" aria-hidden="true"></i><span class="sr-only">Đăng nhập quản trị</span></a>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top" type="button" aria-label="Lên đầu trang">
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
+
+    <script src="./script.js"></script>
+</body>
+</html>

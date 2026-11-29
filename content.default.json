@@ -1,0 +1,78 @@
+{
+  "settings": {
+    "greeting": "Hello, World",
+    "name": "Tinh Nguyen Duy",
+    "nickname": "Nexus",
+    "role": "Full Stack Developer & IT Helpdesk/Support",
+    "intro": "Từ giáo viên Tin học đến người xây dựng và hỗ trợ hệ thống: mình giải thích vấn đề kỹ thuật đủ rõ để người dùng yên tâm, và xử lý đủ nhanh để hệ thống chạy trơn tru.",
+    "terminal_lines": [
+      "> Welcome to my portfolio",
+      "> I'm a Full Stack Developer",
+      "> Currently working with:",
+      "- JavaScript",
+      "- Django",
+      "> Looking for new opportunities",
+      "> Available for freelance work"
+    ],
+    "avatar_url": "./img/avatar.webp",
+    "about_en": "I began my journey with a passion for teaching, studying in the field of Computer Science Education. Throughout my years as a student, I not only accumulated in-depth knowledge about programming, databases, and computer networks but also honed my teaching skills, including explaining complex concepts in an understandable way, patiently listening, and supporting others.\n\nHowever, I realize that I am attracted to the dynamic technology environment, where I can directly apply the knowledge I have learned to solve real-world problems. Therefore, I decided to shift my focus to the IT Helpdesk/Support position. With a solid educational background, I quickly adapt and develop. I have used my communication skills and ability to convey information to listen to and understand users' issues, thereby providing effective and timely solutions. The patience and dedication cultivated in the educational environment help me maintain a positive attitude when dealing with problems, no matter how small.\n\nThis transformation is not a complete change but a unique combination. I have merged technical knowledge from the IT field with soft skills from the Education sector to become an IT Helpdesk/Support specialist who is not only proficient in expertise but also understands users. As a result, I am confident that I can provide the best support experience, contributing to the smooth operation of the system.",
+    "about_vi": "Tôi đã bắt đầu hành trình của mình với niềm đam mê giảng dạy, theo học ngành Sư phạm Tin học. Trong suốt những năm tháng sinh viên, tôi không chỉ tích lũy kiến thức chuyên sâu về lập trình, cơ sở dữ liệu và mạng máy tính mà còn rèn luyện kỹ năng sư phạm, bao gồm việc giải thích các khái niệm phức tạp một cách dễ hiểu, kiên nhẫn lắng nghe và hỗ trợ người khác.\n\nTuy nhiên, tôi nhận thấy mình bị thu hút bởi môi trường công nghệ năng động, nơi tôi có thể ứng dụng trực tiếp những kiến thức đã học vào việc giải quyết các vấn đề thực tế. Vì vậy, tôi quyết định chuyển hướng sang vị trí IT Helpdesk/Support. Với nền tảng sư phạm vững chắc, tôi nhanh chóng thích nghi và phát triển. Tôi đã sử dụng kỹ năng giao tiếp và khả năng truyền đạt để lắng nghe và thấu hiểu các sự cố của người dùng, từ đó đưa ra giải pháp hiệu quả và kịp thời. Sự kiên nhẫn và tận tâm được rèn luyện trong môi trường sư phạm giúp tôi luôn giữ thái độ tích cực khi xử lý các vấn đề, dù là nhỏ nhất.\n\nViệc chuyển đổi này không phải là một sự thay đổi hoàn toàn mà là một sự kết hợp độc đáo. Tôi đã kết hợp kiến thức kỹ thuật từ ngành Tin học với kỹ năng mềm từ ngành Sư phạm để trở thành một chuyên viên IT Helpdesk/Support không chỉ giỏi về chuyên môn mà còn thấu hiểu người dùng. Nhờ vậy, tôi tự tin rằng mình có thể mang lại trải nghiệm hỗ trợ tốt nhất, góp phần vào sự vận hành trơn tru của hệ thống.",
+    "education_title": "Computer Science Teacher Education",
+    "education_school": "HCMC University of Education, 2014",
+    "email": "tinhnd.gigamall@gmail.com",
+    "phone_display": "+84 97-690-5xxx",
+    "phone_copy": "0976905420",
+    "location": "Truong Thanh, HCMC",
+    "github": "https://github.com/otisng",
+    "linkedin": "https://www.linkedin.com/in/tinhnd/",
+    "facebook": "https://fb.com/otis.info",
+    "instagram": "https://www.instagram.com/otisnguyennn/"
+  },
+  "projects": [
+    {
+      "title": "Hệ thống đổi phiếu nhận quà",
+      "description": "Thiết kế hệ thống đổi phiếu nhận quà cho cửa hàng giải trí.",
+      "year": "2025",
+      "tags": ["Bootstrap", "HTML/CSS", "LocalStorage"],
+      "image_url": "./img/proj_doiqua.webp",
+      "link_url": "https://point-exchange-theta.vercel.app/",
+      "accent": "teal",
+      "sort_order": 10,
+      "visible": true
+    },
+    {
+      "title": "Trò chơi điểm số",
+      "description": "Thiết kế dành cho trò chơi lưu điểm số, bắt đầu từ 3 người chơi trở lên.",
+      "year": "2025",
+      "tags": ["Bootstrap", "HTML/CSS", "LocalStorage"],
+      "image_url": "./img/proj_thietlapgame.webp",
+      "link_url": "https://subtotal.vercel.app/",
+      "accent": "cobalt",
+      "sort_order": 20,
+      "visible": true
+    },
+    {
+      "title": "Diệu Nails",
+      "description": "Landing page cho cửa hàng làm móng, dịch vụ làm móng tại nhà.",
+      "year": "2025",
+      "tags": ["Bootstrap", "HTML/CSS", "LocalStorage"],
+      "image_url": "./img/proj_dieunails.webp",
+      "link_url": "https://dieu-nails.vercel.app/",
+      "accent": "violet",
+      "sort_order": 30,
+      "visible": true
+    }
+  ],
+  "skills": [
+    { "title": "Frontend", "icon": "fab fa-react", "items": ["Bootstrap", "TailwindCSS", "JavaScript"], "sort_order": 10, "visible": true },
+    { "title": "Backend", "icon": "fas fa-server", "items": ["Python", "JavaScript"], "sort_order": 20, "visible": true },
+    { "title": "Database", "icon": "fas fa-database", "items": ["MySQL"], "sort_order": 30, "visible": true }
+  ],
+  "stack": [
+    { "name": "JavaScript", "icon": "fab fa-js", "color": "#E3A400", "sort_order": 10, "visible": true },
+    { "name": "Python", "icon": "fab fa-python", "color": "#3776AB", "sort_order": 20, "visible": true },
+    { "name": "Java", "icon": "fab fa-java", "color": "#D1383D", "sort_order": 30, "visible": true },
+    { "name": "Git", "icon": "fab fa-git-alt", "color": "#E4572E", "sort_order": 40, "visible": true },
+    { "name": "Linux", "icon": "fab fa-linux", "color": "#4B5563", "sort_order": 50, "visible": true }
+  ]
+}

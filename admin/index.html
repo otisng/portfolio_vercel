@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Quản trị | TINHND</title>
+    <link rel="icon" href="/img/logo-192.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap">
+    <link rel="stylesheet" href="/tokens.css">
+    <link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+    <!-- Đăng nhập -->
+    <main id="login-view" class="login" hidden>
+        <form id="login-form" class="login-card" autocomplete="on">
+            <img src="/img/logo-192.png" alt="" width="64" height="64" class="login-logo">
+            <h1>Đăng nhập quản trị</h1>
+            <p class="muted">Cập nhật hồ sơ, dự án và kỹ năng hiển thị trên trang chủ.</p>
+
+            <div class="field">
+                <label for="username">Tên đăng nhập</label>
+                <input id="username" name="username" type="text" autocomplete="username" required autofocus>
+            </div>
+            <div class="field">
+                <label for="password">Mật khẩu</label>
+                <div class="pw">
+                    <input id="password" name="password" type="password" autocomplete="current-password" required>
+                    <button type="button" id="pw-toggle" class="pw-toggle" aria-label="Hiện mật khẩu" aria-pressed="false">Hiện</button>
+                </div>
+            </div>
+            <p id="login-error" class="form-error" role="alert" hidden></p>
+            <button type="submit" id="login-submit" class="btn btn-primary btn-block">Đăng nhập</button>
+            <a class="back-link" href="/">Quay về trang chủ</a>
+        </form>
+    </main>
+
+    <!-- Bảng điều khiển -->
+    <div id="app-view" hidden>
+        <header class="topbar">
+            <div class="topbar-inner">
+                <a class="brand" href="/admin" aria-label="Quản trị TINHND">
+                    <img src="/img/logo-192.png" alt="" width="36" height="36">
+                    <span>Quản trị</span>
+                </a>
+                <div class="topbar-actions">
+                    <a class="btn btn-ghost btn-sm" href="/" target="_blank" rel="noopener">Xem trang chủ</a>
+                    <button type="button" id="logout-btn" class="btn btn-ghost btn-sm">Đăng xuất</button>
+                </div>
+            </div>
+            <nav class="tabs" id="tabs" role="tablist" aria-label="Nội dung cần chỉnh sửa">
+                <button role="tab" data-tab="settings" aria-selected="true">Hồ sơ</button>
+                <button role="tab" data-tab="projects" aria-selected="false">Dự án</button>
+                <button role="tab" data-tab="skills" aria-selected="false">Kỹ năng</button>
+                <button role="tab" data-tab="stack" aria-selected="false">Công nghệ</button>
+            </nav>
+        </header>
+
+        <main id="panel" class="panel" role="tabpanel" tabindex="-1"></main>
+    </div>
+
+    <!-- Hộp thoại thêm/sửa -->
+    <dialog id="editor" class="editor">
+        <form method="dialog" id="editor-form" class="editor-form">
+            <header>
+                <h2 id="editor-title">Thêm mục</h2>
+                <button type="button" class="icon-btn" id="editor-close" aria-label="Đóng">&times;</button>
+            </header>
+            <div id="editor-fields" class="editor-fields"></div>
+            <p id="editor-error" class="form-error" role="alert" hidden></p>
+            <footer>
+                <button type="button" class="btn btn-ghost" id="editor-cancel">Huỷ</button>
+                <button type="submit" class="btn btn-primary" id="editor-save">Lưu</button>
+            </footer>
+        </form>
+    </dialog>
+
+    <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
+    <script src="/admin/admin.js"></script>
+</body>
+</html>

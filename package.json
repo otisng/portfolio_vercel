@@ -1,0 +1,19 @@
+{
+  "name": "portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Portfolio TINHND - trang chủ + trang quản trị, dữ liệu động từ Neon Postgres",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "dev": "node --env-file=.env dev-server.js",
+    "db:setup": "node --env-file=.env scripts/setup-db.js",
+    "hash-password": "node scripts/hash-password.js",
+    "test": "node test/api.test.js"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.3.0"
+  }
+}
